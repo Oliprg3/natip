@@ -1,0 +1,6 @@
+{
+  "name": "BreathLab 3D — Biophysics Lung Model",
+  "description": "An interactive 3D biophysics game and laboratory model demonstrating how diaphragm movement, chest volume, and air pressure drive human breathing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
